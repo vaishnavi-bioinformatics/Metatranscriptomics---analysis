@@ -4,26 +4,38 @@ metatranscriptomics data analysis pipeline for quality control, rRNA removal, de
 ## workflow -
 
 STEP 1: Data Download 
+
 Tool : fastq-dump 
+
 Download the raw sequencing data from the NCBI SRA.
 
 STEP 2: Quality Control -
+
 Tool : FastQC
+
 Assessing the raw sequencing reads, including per base sequence quality,Per tile sequence quality,Per sequence quality scores,Per base sequence content,Per sequence GC content,Per base N content,
 Sequence Length Distribution,Sequence Duplication Levels,Overrepresented sequences,Adapter Content.
 
 STEP 3: Quality trimming - 
+
 Tool : Trimmomatic 
+
 removes adapter and low-quality sequences - low quality bases, ambiguous nucleotides and short reads.
 
 STEP 4: rRNA Removal - 
+
 Tool - SortmeRNA 
+
 Filters Ribosomal RNA reads using the default database to enrich messenger RNA reads for downstream analysis.
 
 STEP 5 : Transcript assembly -
+
 Tool - MEGAHIT 
+
 non-rRNA READS are assembled into contigs for each sample.
 
 STEP 6 : Coding sequence prediction (CDS)-
+
 TOOL - PRODIGAL 
+
 protein coding regions in the assembled contigs 
