@@ -1,6 +1,30 @@
 # Metatranscriptomics-
 metatranscriptomics data analysis pipeline for quality control, rRNA removal, de novo assembly, gene prediction, transcript quantification and functional annotation
 
+##Project Overview - 
+This project focuses on metatranscriptomics analysis of microbial communities.The objective of this is to microbial gene expression patterns between control and treatment conditions at 72 hour time point.
+
+Study accession : PRJNA1293448
+
+Analysis approach: paired-end metatranscriptomic sequencing data analysis.
+
+
+#Dataset information 
+Group        SRR ID      
+Control 1    SRR37808539
+Control 2    SRR37808538              
+Treatment 1  SRR37808535         
+Treatment 2  SRR37808534         
+Same substrate: Aos 
+Same time point: 72 h 
+Two biological replicates per group 
+Condition 
+Aos, Mmu, 72 h,   Replicate 1 
+Aos, Mmu, 72 h,   Replicate 2 
+Aos, Pco+Mmu, 72 h, Replicate 1 
+Aos, Pco+Mmu, 72 h, Replicate 2 
+Only variable is presence of P. copri (Mmu vs Pco+Mmu)
+
 ## workflow -
 
 STEP 1: Data Download 
@@ -60,3 +84,8 @@ Tool -  tximport (R) and DESeq2
 
 To combine the Salmon quantification results from all samples into a gene-level count matrix 
 and remove genes with very low read counts before differential expression analysis.
+
+
+
+
+
