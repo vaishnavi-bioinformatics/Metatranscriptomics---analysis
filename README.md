@@ -38,4 +38,25 @@ STEP 6 : Coding sequence prediction (CDS)-
 
 TOOL - PRODIGAL 
 
-protein coding regions in the assembled contigs 
+identifies protein coding regions in the assembled contigs.
+
+STEP 7: Transcriptome Index Construction
+
+Tool - Salmon index 
+
+Build an index of the assembled transcriptome to enable rapid and efficient 
+transcript quantification. 
+
+STEP 8:  Transcript/Gene Expression Quantification 
+
+Tool - Salmon Quant 
+
+To estimate the abundance of transcripts/genes in each sample by measuring how many 
+sequencing reads are associated with each transcript. 
+
+STEP 9: Count Matrix Generation and Filtering
+
+Tool -  tximport (R) and DESeq2
+
+To combine the Salmon quantification results from all samples into a gene-level count matrix 
+and remove genes with very low read counts before differential expression analysis.
