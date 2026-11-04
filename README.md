@@ -10,11 +10,14 @@ Analysis approach: paired-end metatranscriptomic sequencing data analysis.
 
 
 #Dataset information 
-Group        SRR ID      
+
+Group        SRR ID 
+
 Control 1    SRR37808539
 Control 2    SRR37808538              
 Treatment 1  SRR37808535         
-Treatment 2  SRR37808534         
+Treatment 2  SRR37808534   
+
 Same substrate: Aos 
 Same time point: 72 h 
 Two biological replicates per group 
