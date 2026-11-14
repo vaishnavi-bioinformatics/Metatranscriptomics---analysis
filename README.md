@@ -25,16 +25,6 @@ Analysis approach: paired-end metatranscriptomic sequencing data analysis.
 | Treatment | SRR37808535 | Aos + Pco + Mmu |
 
 
-Same substrate: Aos 
-Same time point: 72 h 
-Two biological replicates per group 
-Condition 
-Aos, Mmu, 72 h,   Replicate 1 
-Aos, Mmu, 72 h,   Replicate 2 
-Aos, Pco+Mmu, 72 h, Replicate 1 
-Aos, Pco+Mmu, 72 h, Replicate 2 
-Only variable is presence of P. copri (Mmu vs Pco+Mmu)
-
 ## workflow -
 
 STEP 1: Data Download 
