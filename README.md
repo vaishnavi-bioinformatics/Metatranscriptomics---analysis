@@ -14,8 +14,11 @@ Analysis approach: paired-end metatranscriptomic sequencing data analysis.
 Group                      SRR ID 
 
 Control 1                 SRR37808539
+
 Control 2                 SRR37808538              
+
 Treatment 1               SRR37808535         
+
 Treatment 2               SRR37808534   
 
 Same substrate: Aos 
