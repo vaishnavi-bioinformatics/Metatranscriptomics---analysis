@@ -46,7 +46,7 @@ The metatranscriptomic analysis was performed using the following workflow:
 6. **ORF Prediction:** Prodigal was used to predict protein-coding sequences.
 7. **Functional Annotation:** DIAMOND was used for protein similarity searches against the UniProt database.
 8. **Transcript Quantification:** Salmon was used to quantify transcript abundance.
-9. **Count Matrix Generation and Filtering:**tximport (R) and DESeq2 was used to combine the Salmon quantification results from all samples into a gene-level count matrix 
+9. **Count Matrix Generation and Filtering:** tximport (R) and DESeq2 was used to combine the Salmon quantification results from all samples into a gene-level count matrix 
 and remove genes with very low read counts before differential expression analysis.
 10. **Functional Enrichment:** GO and KEGG enrichment analyses were performed to investigate biological functions and metabolic pathways.
 
