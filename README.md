@@ -9,17 +9,21 @@ Study accession : PRJNA1293448
 Analysis approach: paired-end metatranscriptomic sequencing data analysis.
 
 
-#Dataset information 
+## Dataset Information
 
-Group                      SRR ID 
+- **NCBI BioProject:** PRJNA1293448
+- **Data type:** Paired-end metatranscriptomic sequencing
+- **Sampling time:** 72 hours
 
-Control 1                 SRR37808539
+### Sample Information
 
-Control 2                 SRR37808538              
+| Group | Sample ID | Condition |
+|---|---|---|
+| Control | SRR37808538 | Aos |
+| Control | SRR37808539 | Aos |
+| Treatment | SRR37808534 | Aos + Pco + Mmu |
+| Treatment | SRR37808535 | Aos + Pco + Mmu |
 
-Treatment 1               SRR37808535         
-
-Treatment 2               SRR37808534   
 
 Same substrate: Aos 
 Same time point: 72 h 
