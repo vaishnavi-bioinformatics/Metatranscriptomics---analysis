@@ -1,0 +1,2 @@
+"category","subcategory","ID","Description","GeneRatio","BgRatio","RichFactor","FoldEnrichment","oddsRatio","zScore","pvalue","p.adjust","qvalue","geneID","Count","SetSize","DESize","UniverseSize"
+"Cellular Processes","Cellular community - prokaryotes","ko02026","Biofilm formation","4/16","17/938",0.235294117647059,13.7941176470588,23.3076923076923,7.00921387109194,0.000118124522732805,0.00318936211378573,0.00298419846903928,"K14051/K21084/K21088/K11931",4,17,16,938
