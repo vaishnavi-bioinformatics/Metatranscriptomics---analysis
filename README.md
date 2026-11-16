@@ -51,6 +51,15 @@ and remove genes with very low read counts before differential expression analys
 10. **Functional Enrichment:** GO and KEGG enrichment analyses were performed to investigate biological functions and metabolic pathways.
 
 
+## Repository Structure
+
+```text
+├── data/                   # Sample metadata and count matrices
+├── scripts/                # Upstream shell scripts and downstream R analysis scripts
+├── results/                # Differential expression tables, functional annotations, and figures
+└── pipeline_overview.md    # Detailed step-by-step pipeline documentation
+```
+
 
 
 
